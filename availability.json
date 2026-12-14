@@ -1,11 +1,12 @@
 {
   "schemaVersion": 1,
   "source": "Booking.com + Airbnb iCal",
-  "lastUpdated": "2026-12-13T23:39:06Z",
+  "lastUpdated": "2026-12-14T13:32:37Z",
   "horizonDays": 1479,
   "horizonStartDate": "2026-12-14",
   "calendarEndDate": "2030-12-31",
   "blockedDates": [
+    "2026-12-14",
     "2026-12-18",
     "2026-12-19",
     "2026-12-20",
